@@ -1,0 +1,43 @@
+====================================================================
+AI PROMPT ENGINEERING DOCUMENTATION - LAB 13 (OPEN ENDED LAB)
+Student: Bareera Samra (20251-40122)
+Project: Eatoration
+====================================================================
+
+1. BRAND IDENTITY PROMPT
+Prompt:
+"Act as a restaurant branding specialist. Create a brand identity for a modern artisan bistro in Karachi combining traditional 
+Pakistani spices with wood-fired cooking. Provide a memorable brand name, a 7-word tagline, and a warm color palette."
+
+Output Summary:
+Generated the brand name 'Eatoration', tagline 'Fire-Roasted Flavors, Crafted with Soul', and a charcoal-amber color scheme.
+
+--------------------------------------------------------------------
+
+2. SECTION HEADINGS & BODY CONTENT PROMPT
+Prompt:
+"Write concise, welcoming website copy forEatoration's 'Our Culinary Story' section (under 60 words). 
+Highlight fresh local ingredients, hearth baking, and a cozy dining atmosphere for families and food lovers."
+
+Output Summary:
+Generated the introductory story paragraph used in Section 1 of index.html.
+
+--------------------------------------------------------------------
+
+3. PRODUCT / SERVICE DESCRIPTIONS PROMPT
+Prompt:
+"Act as a culinary menu copywriter. Write 3 mouth-watering signature dish descriptions (one main course, one burger, and one dessert) for Eatoration, 
+each under 20 words, including realistic PKR prices."
+
+Output Summary:
+Generated descriptions and pricing for Smoked Saffron Karahi, Ember-Charred Beef Burger, and Cardamom Pistachio Tres Leches.
+
+--------------------------------------------------------------------
+
+4. CONTACT INFORMATION & DETAILS PROMPT
+Prompt:
+"Generate realistic local contact details for a boutique restaurant located in Bukhari Commercial,
+ DHA Phase 6, Karachi, including street address, phone number, and a friendly reservation prompt."
+
+Output Summary:
+Generated the DHA Phase 6 location details and reservation form guidance used in Section 3.
