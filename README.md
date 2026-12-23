@@ -1,4 +1,4 @@
-# Saffron & Ember Bistro – Restaurant Menu & Information Portal
+# Eatoration – Restaurant Menu & Information Portal
 
 A responsive single-page restaurant website built for **CSP-111 (Introduction to Information & Communication Technology) – Lab 13 (Open Ended Lab)** at the College of Computer Science & Information Systems.
 
