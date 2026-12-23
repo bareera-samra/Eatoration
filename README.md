@@ -3,8 +3,8 @@
 A responsive single-page restaurant website built for **CSP-111 (Introduction to Information & Communication Technology) – Lab 13 (Open Ended Lab)** at the College of Computer Science & Information Systems.
 
 ## Live Demo
-- **Live Website:** https://github.io
-- **GitHub Repository:** https://github.com
+- **Live Website:** https://bareera-samra.github.io/Eatoration/
+- **GitHub Repository:** https://github.com/bareera-samra/Eatoration
 
 ## Features
 - **Semantic HTML5 Structure:** Built with `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, and `<footer>`.
