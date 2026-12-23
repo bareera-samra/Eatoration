@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eatoration | Artisan Dining</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS (Page-specific hero & badge styling) -->
+    <style>
+        .hero-banner {
+            background: linear-gradient(135deg, #2b1d16, #5c3a21);
+            color: #fff8f0;
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 4px solid #d97706;
+        }
+        .badge-special {
+            background-color: #d97706;
+            color: #ffffff;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo">Eatoration</div>
+        <nav>
+            <a href="#about">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Reserve & Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Banner -->
+        <div class="hero-banner">
+            <span class="badge-special">Open Daily in DHA Phase 6, Karachi</span>
+            <h1>Fire-Roasted Flavors, Crafted with Soul</h1>
+            <!-- Inline CSS Demonstration -->
+            <p style="font-style: italic; color: #fde68a; margin-top: 10px;">
+                Where traditional spice blends meet modern wood-fired dining.
+            </p>
+            <button id="themeToggleBtn" class="btn-primary">Switch to Warm Parchment Theme</button>
+        </div>
+
+        <!-- Section 1: About -->
+        <section id="about" class="content-section">
+            <h2>Our Culinary Story</h2>
+            <p>
+                Founded in Karachi, Eatoration brings together locally sourced spices, slow-simmered broths, and artisanal hearth baking. Every plate is prepared fresh to order for families, food lovers, and late-night coffee seekers.
+            </p>
+        </section>
+
+        <!-- Section 2: Menu Showcase -->
+        <section id="menu" class="content-section">
+            <h2>Signature Menu</h2>
+            <div class="menu-grid">
+                <article class="menu-card">
+                    <h3>Smoked Saffron Karahi <span class="price">Rs. 1,850</span></h3>
+                    <p>Char-grilled chicken simmered in heirloom tomato gravy, Kashmiri saffron, and roasted cumin.</p>
+                </article>
+                <article class="menu-card">
+                    <h3>Ember-Charred Beef Burger <span class="price">Rs. 1,450</span></h3>
+                    <p>Double smashed beef patty, caramelized onions, smoked cheddar, and roasted garlic aioli on brioche.</p>
+                </article>
+                <article class="menu-card">
+                    <h3>Cardamom Pistachio Tres Leches <span class="price">Rs. 790</span></h3>
+                    <p>Soft vanilla sponge soaked in green cardamom milk, topped with whipped cream and roasted pistachios.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Section 3: Contact & Table Reservation Form -->
+        <section id="contact" class="content-section">
+            <h2>Book a Table or Send an Inquiry</h2>
+            <p><strong>Address:</strong> Lane 4, Bukhari Commercial, DHA Phase 6, Karachi | <strong>Phone:</strong> +92 300 8245190</p>
+
+            <form id="contactForm" novalidate>
+                <label for="fullName">Full Name:</label>
+                <input type="text" id="fullName" placeholder="Enter your name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" placeholder="you@example.com" required>
+
+                <label for="message">Reservation Details / Message:</label>
+                <textarea id="message" rows="4" placeholder="Date, number of guests, or dietary notes..." required></textarea>
+
+                <button type="submit" class="btn-primary">Confirm Inquiry</button>
+            </form>
+            <p id="formFeedback" class="feedback-msg"></p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Eatoration | Designed by Bareera Samra (20251-40122)</p>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
